@@ -32,7 +32,7 @@ You can find all of the KivoPad Case files in the [3D_Files](/3D_Files/) folder.
 
 Note: The keybindings defined in the firmware are just there for testing purposes, you can use the ZMK Studio website to create your desired keybindings. See [Changing The Keybindings](#changing-the-keybindings) for more info.
 
-1. Download the latest firmware file created by Github Actions.
+1. Download the latest firmware file created by Github Actions. (See [Firmware](/Firmware/))
 2. Unzip the file. (You should get a .uf2 file)
 3. Connect the KivoPad with a USB cable to your PC.
 4. Press the RESET button on the PCB.
@@ -47,11 +47,18 @@ Once the firmware is flashed you get a default set of keybindings. To change the
 
 Please note that some of the parts on LCSC have a minimum ordering quantity.
 
-|Item                                                            |Qty|Supplier|Cost/item        |Total Cost|link                                                    |
-|----------------------------------------------------------------|---|--------|-----------------|----------|--------------------------------------------------------|
-|PCB                                                             |1  |JLCPCB  |$10.80           |$10.80    |[JLCPCB](https://jlcpcb.com/)                           |
-|Components from LSCS(Please upload the PCB BOM to their website)|1  |LSCS    |$10.75(Estimated)|$10.75    |[LCSC](https://www.lcsc.com)                            |
-|500mAh Battery                                                  |1  |Amazon  |$8.99            |$8.99     |[Amazon](https://www.amazon.com/dp/B0CNLN7F24?_encoding=UTF8&th=1)|
-|NRF ProMicro                                                    |1  |Amazon  |$7.99            |$7.99     |[Amazon](https://www.amazon.com/NRF52840-Development-Bluetooth-Wireless-Electronics/dp/B0GSZ7FD6T?crid=28RUQAMFK7QT&dib=eyJ2IjoiMSJ9.GWqFJJiGzPOkrPepnTW2lg0pKNpktU-gSLKc1_Ol_DiJiCMFsY3ptQin8xmzcyVmzBP6vw3q7lq2BLuM6pd1Re0Sm8vf3-ntIHdseWcDm_J9-y97sNE2W_M1EGpSsGQA0I3fdi4X4wzkXUPc2N7chNvlcFz30ovYs32drentfmamaVW2p8rHEmWKn-y1dN6axAHIjgqZnuNgHV6PRnLASYTqnfzWHgj3WK2OousnZhc.e4BAtEWwEBqlHYGfbpeY_3F9Lf-DXQJkWgH1FxNQJuk&dib_tag=se&keywords=nrf%2Bpro%2Bmicro&qid=1794163024&sprefix=nrf%2Bpr%2Caps%2C346&sr=8-4&th=1)|
-|Estimated total shipping                                        |1  |        |                 |$10.00    |                                                        |
-|Estimated TOTAL                                                 |   |        |                 |$40.54    |                                                        |
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+|---|---|---:|---:|---:|---|
+| PCB | 1 | JLCPCB | $10.80 | $10.80 | [JLCPCB](https://jlcpcb.com/) |
+| 100nF Capacitor CL05B104KB54PNC (C307331) - MOQ 100 (need 4) | 100 | LCSC | $0.0087 | $0.87 | [LCSC](https://www.lcsc.com/product-detail/C307331.html) |
+| 1N4148WS Diode (C917117) - MOQ 50 (need 16) | 50 | LCSC | $0.0083 | $0.42 | [LCSC](https://www.lcsc.com/product-detail/C917117.html) |
+| 5.1kΩ Resistor 0402WGF5101TCE (C25905) - MOQ 100 (need 4) | 100 | LCSC | $0.0008 | $0.08 | [LCSC](https://www.lcsc.com/product-detail/C25905.html) |
+| Tactile Switch KMR221GLFS (C72443) | 1 | LCSC | $1.2041 | $1.20 | [LCSC](https://www.lcsc.com/product-detail/C72443.html) |
+| Slide Switch JS202011SCQN (C221666) | 1 | LCSC | $1.2455 | $1.25 | [LCSC](https://www.lcsc.com/product-detail/C221666.html) |
+| Rotary Encoder EC11E15244B2 (C470754) | 2 | LCSC | $2.4063 | $4.81 | [LCSC](https://www.lcsc.com/product-detail/C470754.html) |
+| Keyboard Switch CPG151101D13 (C49234235) - need 14 (sold in 5s) | 15 | LCSC | $0.1086 | $1.63 | [LCSC](https://www.lcsc.com/product-detail/C49234235.html) |
+| Keyboard Switch CPG151101S11-2 (C49352235) - need 14 (sold in 10s) | 20 | LCSC | $0.0463 | $0.93 | [LCSC](https://www.lcsc.com/product-detail/C49352235.html) |
+| 500mAh Battery | 1 | Amazon | $8.99 | $8.99 | [Amazon](https://www.amazon.com/dp/B0CNLN7F24?_encoding=UTF8&th=1) |
+| NRF ProMicro | 1 | Amazon | $7.99 | $7.99 | [Amazon](https://www.amazon.com/NRF52840-Development-Bluetooth-Wireless-Electronics/dp/B0GSZ7FD6T?crid=28RUQAMFK7QT&dib=eyJ2IjoiMSJ9.GWqFJJiGzPOkrPepnTW2lg0pKNpktU-gSLKc1_Ol_DiJiCMFsY3ptQin8xmzcyVmzBP6vw3q7lq2BLuM6pd1Re0Sm8vf3-ntIHdseWcDm_J9-y97sNE2W_M1EGpSsGQA0I3fdi4X4wzkXUPc2N7chNvlcFz30ovYs32drentfmamaVW2p8rHEmWKn-y1dN6axAHIjgqZnuNgHV6PRnLASYTqnfzWHgj3WK2OousnZhc.e4BAtEWwEBqlHYGfbpeY_3F9Lf-DXQJkWgH1FxNQJuk&dib_tag=se&keywords=nrf%2Bpro%2Bmicro&qid=1794163024&sprefix=nrf%2Bpr%2Caps%2C346&sr=8-4&th=1) |
+| Estimated total shipping | 1 |  |  | $10.00 |  |
+| **Estimated TOTAL** |  |  |  | **$48.97** |  |
