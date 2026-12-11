@@ -1,0 +1,1 @@
+The latest firmware should be downloaded from Github Actions. The firmware in this folder may not be the latest version!!!
