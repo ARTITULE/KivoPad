@@ -63,7 +63,7 @@
         b-gpios = <&pro_micro 1
             (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
 
-        steps = <15>;
+        steps = <30>;
         status = "okay";
     };
 
@@ -76,7 +76,7 @@
         b-gpios = <&pro_micro 16
             (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
 
-        steps = <15>;
+        steps = <30>;
         status = "okay";
     };
 
