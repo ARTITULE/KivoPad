@@ -16,24 +16,26 @@
         
         keys  //                     w   h    x    y     rot    rx    ry
             = <&key_physical_attrs 100 100    0    0       0     0     0>
-            , <&key_physical_attrs 100 100  100    0       0     0     0>
-            , <&key_physical_attrs 100 100  200    0       0     0     0>
-            , <&key_physical_attrs 100 100  300    0       0     0     0>
+            , <&key_physical_attrs 100 100  110    0       0     0     0>
+            , <&key_physical_attrs 100 100  220    0       0     0     0>
+            , <&key_physical_attrs 100 100  330    0       0     0     0>
 
-            , <&key_physical_attrs 100 100    0  100       0     0     0>
-            , <&key_physical_attrs 100 100  100  100       0     0     0>
-            , <&key_physical_attrs 100 100  200  100       0     0     0>
-            , <&key_physical_attrs 100 100  300  100       0     0     0>
+            , <&key_physical_attrs 100 100    0  110       0     0     0>
+            , <&key_physical_attrs 100 100  110  110       0     0     0>
+            , <&key_physical_attrs 100 100  220  110       0     0     0>
+            , <&key_physical_attrs 100 100  330  110       0     0     0>
 
-            , <&key_physical_attrs 100 100    0  200       0     0     0>
-            , <&key_physical_attrs 100 100  100  200       0     0     0>
-            , <&key_physical_attrs 100 100  200  200       0     0     0>
-            , <&key_physical_attrs 100 100  300  200       0     0     0>
+            , <&key_physical_attrs 100 100    0  220       0     0     0>
+            , <&key_physical_attrs 100 100  110  220       0     0     0>
+            , <&key_physical_attrs 100 100  220  220       0     0     0>
+            , <&key_physical_attrs 100 100  330  220       0     0     0>
 
-            , <&key_physical_attrs 100 100    0  300       0     0     0>
-            , <&key_physical_attrs 100 100  100  300       0     0     0>
-            , <&key_physical_attrs 100 100  200  300       0     0     0>
-            , <&key_physical_attrs 100 100  300  300       0     0     0>
+            , <&key_physical_attrs 100 100  250  365    1500   300   415>
+            , <&key_physical_attrs 100 100  370  420  (-3500)  420   470>
+
+            , <&key_physical_attrs  70  70  445    5       0     0     0>
+            
+            , <&key_physical_attrs  70  70  565  235       0     0     0>
             ;
 
     };
