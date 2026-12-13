@@ -33,7 +33,7 @@
             &trans &trans &trans &trans
             &trans &trans &trans &trans
         >;
-    }
+    };
 
     combos {
         compatible = "zmk,combos";
