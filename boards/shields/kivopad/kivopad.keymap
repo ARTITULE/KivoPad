@@ -15,7 +15,7 @@
                 &kp A &kp B &kp C &kp D
                 &kp E &kp F &kp G &kp H
                 &kp I &kp J &kp K &kp L
-                &kp RET &kp ESC &kp C_MUTE &studio_unlock
+                &kp RET &kp ESC &kp C_MUTE &kp F6
             >;
             sensor-bindings = <
                 &inc_dec_kp C_VOL_UP C_VOL_DN
@@ -23,4 +23,14 @@
             >;
         };
     };
+
+    combos {
+        compatible = "zmk, combos";
+
+        combo_studio_unlock {
+            timeout-ms = <150>;
+            key-positions = <12 13 15>;
+            bindings = <&studio_unlock>;
+        }:
+    }:
 };
