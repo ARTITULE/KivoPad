@@ -21,19 +21,21 @@
                 &inc_dec_kp C_VOL_UP C_VOL_DN
                 &inc_dec_kp PG_UP PG_DN
             >;
+        };    
+        
+        fusion_layer {
+            display-name = "Fusion";
+
+            bindings = <
+                &trans &trans &trans &trans
+                &trans &trans &trans &trans
+                &trans &trans &trans &trans
+                &trans &trans &trans &trans
+            >;
         };
     };
     
-    fusion_layer {
-        display-name = "Fusion";
 
-        bindings = <
-            &trans &trans &trans &trans
-            &trans &trans &trans &trans
-            &trans &trans &trans &trans
-            &trans &trans &trans &trans
-        >;
-    };
 
     combos {
         compatible = "zmk,combos";
