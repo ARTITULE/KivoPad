@@ -31,6 +31,6 @@
             timeout-ms = <150>;
             key-positions = <12 13 15>;
             bindings = <&studio_unlock>;
-        }:
-    }:
+        };
+    };
 };
