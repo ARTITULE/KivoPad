@@ -12,10 +12,10 @@
 
         default_layer {
             bindings = <
-                &kp A &kp B &kp C &kp D
+                &kp A &kp B &kp C &kp BACKSPACE
                 &kp E &kp F &kp G &kp H
-                &kp I &kp J &kp K &kp L
-                &lt 1 C &kp ESC &kp C_MUTE &kp F6
+                &kp I &kp J &kp K &kp LG(Z)
+                &kp LG(C) &lt 1 ENTER &kp C_MUTE &kp F6
             >;
             sensor-bindings = <
                 &inc_dec_kp C_VOL_UP C_VOL_DN
