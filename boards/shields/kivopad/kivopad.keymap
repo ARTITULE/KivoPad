@@ -30,7 +30,7 @@
                 &kp H &kp E &kp F &kp Q
                 &kp L &kp R &kp C &kp P
                 &kp M &kp T &kp O &kp X
-                &kp M &kp D &kp C_MUTE &kp F6
+                &kp D &kp A &kp C_MUTE &kp F6
             >;
         };
     };
